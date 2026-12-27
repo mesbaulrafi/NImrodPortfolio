@@ -1,4 +1,4 @@
-import React from "react";
+
 import Conteinar from "../Conteinar";
 import { FaArrowRight } from "react-icons/fa";
 import Images from "../Images";
